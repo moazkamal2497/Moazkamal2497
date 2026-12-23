@@ -2,7 +2,7 @@
 
 Senior Data Analyst at Al Safy Group, turning messy data into clear decisions.
 
-I also build small, useful web apps for everyday problems, like Splitify, a simple way to split bills with friends.
+I also built small, useful web apps for everyday problems, like Splitify, a simple way to split bills with friends.
 
 ## Projects
 
